@@ -13,7 +13,7 @@ He creat una carpeta per guardar els scripts al servidor Ubuntu.
 
 He creat el script `check_root.sh` per comprovar si l'usuari té permisos de superusuari.
 
-![Captura 1](captura1.1.png)
+![Captura 1](img/captura1.1.png)
 
 He executat el script sense permisos de root i he comprovat que retorna el codi 1.
 
